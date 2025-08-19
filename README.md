@@ -21,8 +21,8 @@ Get [Cursor IDE](https://cursor.com) (it's free) if you haven't already.
 ### 2. Copy the Rules
 Clone this repo and copy the rule files to your project:
 ```bash
-git clone https://github.com/yourusername/cursor-ai-rules
-cp cursor-ai-rules/rules/* your-project/
+git clone https://github.com/jRichardCotting/cursor-rules-sr-developers
+cp cursor-rules-sr-developers/rules/* your-project/
 ```
 
 ### 3. Start Your First Feature
